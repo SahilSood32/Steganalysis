@@ -1,0 +1,13 @@
+tensorflow>=2.11
+keras
+numpy
+opencv-python
+scipy
+pillow
+pandas
+matplotlib
+scikit-learn
+xgboost
+seaborn
+joblib
+tqdm
